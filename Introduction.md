@@ -13,6 +13,3 @@ You can view the UI Design for this application in this [Figma project](https://
 
 ## Any questions?
 If you need help at all setting up this project, feel free to contact me on my email at <maxwill.kelly@gmail.com>.
-
-## Next page
-To begin setting up the front-end mobile application, move to the [Mobile Application Stack](https://github.com/maxwillkelly/ev-charging-analyser/wiki)
