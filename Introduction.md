@@ -3,10 +3,16 @@ EV Charging Analyser is a manufacturer agnostic companion app for electric vehic
 
 EV Charging Analyser is divided into two projects: the front-end mobile application [ev-charging-analyser](https://github.com/maxwillkelly/ev-charging-analyser) which uses React Native to compile binaries for iOS and Android (Android was the main development platform) and the back-end API [ev-charging-analyser-api](https://github.com/maxwillkelly/ev-charging-analyser-api) which uses NestJS. Each project has their own Github repository, deployment mechanisms, CI/CD tools and documentation. 
 
-Regardless, both the front-end and the back-end projects use [TypeScript](https://www.typescriptlang.org/) as their programming language. TypeScript is a compiler that adds additional features most notably static typing to regular JavaScript.  
+Regardless, both the front-end and the back-end projects use [TypeScript](https://www.typescriptlang.org/) as their programming language. TypeScript is a compiler that adds additional features most notably static typing to regular JavaScript.
 
 ## This repository
 In this repository, we focus on the front-end mobile application. The documentation for the back-end API can be found here: [Back-end API Docs](https://github.com/maxwillkelly/ev-charging-analyser-api/wiki).
+
+## Quickstart
+To run the mobile application, I recommend looking at the [Quickstart Guide](https://github.com/maxwillkelly/ev-charging-analyser/wiki/Quickstart).
+
+## Developing
+To start developing this application further, I recommend forking its repository on Github, you can do this by clicking the button in the top-right corner. 
 
 ## UI design
 You can view the UI Design for this application in this [Figma project](https://www.figma.com/file/xgPy8oogtIV03W0p1rrUxU/ev-charging-analyser?node-id=0%3A1).
