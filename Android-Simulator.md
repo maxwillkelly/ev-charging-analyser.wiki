@@ -1,5 +1,8 @@
 ## Introduction 
+This is a guide for running EV Charging Analyser on an Android Simulator. This can be done on Windows, macOS or Linux.
 
+## Additional information
+I highly recommend this guide [Expo Docs iOS Simulator](https://docs.expo.dev/workflow/ios-simulator/) which this guide is based on for more detailed information.
 ## Prerequisites
 * [Android Studio](https://developer.android.com/studio)
 
