@@ -1,8 +1,6 @@
 ## Introduction 
 This is a guide for running EV Charging Analyser on an Android Simulator. This can be done on Windows, macOS or Linux.
 
-## Additional information
-I highly recommend this guide [Expo Docs iOS Simulator](https://docs.expo.dev/workflow/ios-simulator/) which this guide is based on for more detailed information.
 ## Prerequisites
 * [Android Studio](https://developer.android.com/studio)
 
@@ -56,5 +54,8 @@ You may be prompted to install a Hypervisor Driver, do this if you're prompted t
 Click **Create virtual device** and choose a **Pixel 4** which is the main device I used to test the application. The important detail is to choose a device with a Play Store symbol, as otherwise, Google Maps will fail to load. 
 
 Next, choose a suitable version to cover a large swath of devices, I used Oreo API 26 and click on the **download** button. Proceed through the wizard and press Finish when 
+
+## Additional information
+I highly recommend this guide [Expo Docs iOS Simulator](https://docs.expo.dev/workflow/ios-simulator/) which this guide is based on, for more detailed information.
 
 
