@@ -32,10 +32,10 @@ To start a basic development server that you can use for iOS/Android devices or 
 yarn start
 ```
 
-### Running on your phone
+## Running on your phone
 You can run a development build of the application without having to set up a simulator. However, any application you run on your phone won't be able to connect to a locally-run API version (at least without hosting it). To do this you need to install Expo Go on your phone via either the [Google Play Store](https://play.google.com/store/apps/details?id=host.exp.exponent) or the [App Store](https://apps.apple.com/app/apple-store/id982107779) on iOS.
 
 You should then be able to log in using your expo account and start the development server, although it can be fiddly you should be able with relative ease to get the project running on your phone: with support for features such as hot reloading. Just make sure both your computer and your phone are connected to the same network otherwise this will not work!
 
-## Simulator
+## Running in a simulator
 To run a development build of the application on your local machine, you need to first set up a simulator. You can visit the docs on how to do this for [iOS](https://github.com/maxwillkelly/ev-charging-analyser/wiki/iOS-Simulator/) or [Android](https://github.com/maxwillkelly/ev-charging-analyser/wiki/Android-Simulator/)
