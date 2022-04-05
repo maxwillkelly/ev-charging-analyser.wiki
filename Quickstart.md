@@ -37,13 +37,10 @@ You can run a development build of the application without having to set up a si
 
 You should then be able to log in using your expo account and start the development server, although it can be fiddly you should be able with relative ease to get the project running on your phone: with support for features such as hot reloading. Just make sure both your computer and your phone are connected to the same network otherwise this will not work!
 
-
-
 ## Running on a simulator
 
-## Simulator Prequestites
-* [Android Studio]()
-* [Xcode]()
+### Android 
+### iOS
 
 ## Simulator
 ### Android
