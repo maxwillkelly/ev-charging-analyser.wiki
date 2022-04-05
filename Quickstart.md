@@ -27,9 +27,19 @@ yarn install
 ```
 
 ### Start development server
-To start a basic development server which you can use for iOS/Android devices or simulators, you run:
+To start a basic development server that you can use for iOS/Android devices or simulators, you run:
 ```
 yarn start
+```
+
+### Start simulators
+To start simulators for Android and iOS, you can run:
+```
+yarn android
+```
+
+```
+yarn ios
 ```
 
 ## Simulator Prequestites
