@@ -30,6 +30,9 @@ There are two main CLIs to create and manage React Native applications: The [Rea
 ## React Navigation
 [React Navigation](https://reactnavigation.org/) is a tool for routing and navigation within a React Native application. It is used to create on-screen elements such as headers and footers e.g. application bar on pages. Most of the content for React Navigation can be found under `/navigation` and some TypeScript types can be found under `/types.tsx`.
 
+## React Native Paper
+[React Native Paper](https://callstack.github.io/react-native-paper/) is a collection of React Native components that are designed to follow Google's Material UI design guidelines. React Native Paper is only used for inputs on the Login and Register screens found under `/screens/LoginScreen.tsx` and `/screens/RegisterScreen.tsx`. Most of the application's design is not written using any UI library.
+
 ## React Query
 [React Query](https://react-query.tanstack.com/) is a data-fetching library for React. We use it to connect to the API to query and mutate data. Under the hood, we use axios to fetch the data from the API, which can be found under the `/api` directory and types for the variables and the response can be found under `/api/dtos`. We then use react-query in each of the screens to deal with the manage the state of the component and the success and error responses.
 
