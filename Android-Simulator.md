@@ -56,6 +56,6 @@ Click **Create virtual device** and choose a **Pixel 4** which is the main devic
 Next, choose a suitable version to cover a large swath of devices, I used Oreo API 26 and click on the **download** button. Proceed through the wizard and press Finish when 
 
 ## Additional information
-I highly recommend this guide [Expo Docs iOS Simulator](https://docs.expo.dev/workflow/ios-simulator/) which this guide is based on, for more detailed information.
+I highly recommend this guide [Expo Docs Android Simulator](https://docs.expo.dev/workflow/android-simulator/) which this guide is based on, for more detailed information.
 
 
