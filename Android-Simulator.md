@@ -3,7 +3,6 @@ This is a guide for running EV Charging Analyser on an Android Simulator. This c
 
 ## Prerequisites
 * [Android Studio](https://developer.android.com/studio)
-* [Android SDK Platform Tools](https://developer.android.com/studio/releases/platform-tools)
 
 ## Install Android Studio Tools
 Open Android Studio. NOTE: You can exit the start-up screen on the first launch, which is to create a new project. On the startup screen click on the **More Actions** / **Three dots** / **Configure** dropdown and choose **SDK Manager**. 
@@ -12,6 +11,7 @@ If you haven't installed an Android SDK yet you may see a warning that says "The
 
 Click on the **SDK Tools** tab and make sure the following options are fully selected:
 * Android SDK Build-Tools
+* Android SDK Command-line Tools
 * Google Play services
 
 ## macOS Configuration
