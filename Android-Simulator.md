@@ -53,7 +53,10 @@ You may be prompted to install a Hypervisor Driver, do this if you're prompted t
 
 Click **Create virtual device** and choose a **Pixel 4** which is the main device I used to test the application. The important detail is to choose a device with a Play Store symbol, as otherwise, Google Maps will fail to load. 
 
-Next, choose a suitable version to cover a large swath of devices, I used Oreo API 26 and click on the **download** button. Proceed through the wizard and press Finish when 
+Next, choose a suitable version to cover a large swath of devices, I used Oreo API 26 and click on the **download** button. Proceed through the wizard and press Finish. You can then launch the development server by running:
+```
+yarn android
+```
 
 ## Additional information
 I highly recommend this guide [Expo Docs Android Studio Emulator](https://docs.expo.dev/workflow/android-studio-emulator/) which this guide is based on, for more detailed information.
