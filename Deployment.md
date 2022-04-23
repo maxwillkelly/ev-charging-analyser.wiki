@@ -1,3 +1,6 @@
+## Introduction
+To deploy the mobile application, Expo has a build tool called EAS that can be used to compile a manage a variety of different deployments. In this project, EAS uploads the source code to Expo's build service which then builds and hosts an APK file which can be installed on an Android device.
+
 ## Environments
 There are three main profiles that are used to develop the mobile application. Though they actually don't vary that much, they are:
 * **Development:** This is used when the application is launched using the development server, this uses the back-end configured by the developer using a .env file.
